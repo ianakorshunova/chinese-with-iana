@@ -969,3 +969,13 @@ p { font-size: 18px; }
     grid-template-columns: 1fr;
   }
 }
+
+.contact-note {
+    margin-top: 24px;
+    font-size: 13px;
+    line-height: 1.6;
+    opacity: 0.75;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
